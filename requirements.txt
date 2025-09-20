@@ -1,0 +1,10 @@
+flask
+flask-smorest
+python-dotenv
+sqlalchemy
+flask-sqlalchemy
+flask-bcrypt
+pymysql
+cryptography
+flask-jwt-extended
+flask_migrate
